@@ -1,3 +1,4 @@
 sk-3b11d22fe2b97aeb992cd7f8b9aff75457f52a9b832f74fa7008918d18e25ba4
 https://api.sandbase.ai/v1/mcp
 xpl_9ec1fac702c61dabda45fcc5f861f5c23e7086e8
+ak_XT2XP4RE9FCD0KP6C89DJ4G3ZK45667D freepi
