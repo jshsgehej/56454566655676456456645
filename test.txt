@@ -9,3 +9,5 @@ curl https://api.orcarouter.ai/v1/chat/completions \
     "model": "orcarouter/auto",
     "messages": [{"role":"user","content":"Hello, OrcaRouter!"}]
   }'
+
+modal token set --token-id ak-qs3hO6BypUUk43vIG0pFkx --token-secret as-hSKo4gd9jiOXARdMbBHuvX --profile=jshsgehej
