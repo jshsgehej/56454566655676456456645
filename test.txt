@@ -17,5 +17,7 @@ modal token set --token-id ak-qs3hO6BypUUk43vIG0pFkx --token-secret as-hSKo4gd9j
 
 
 
-dl_sk_d8q1zq6nc6_22ab5072fde0_lxz5CXjHfwUOsE8zk0Ng9A1vr9gzWHF8CxF6dQO_89k
+OPENAI_BASE_URL=https://api.quotum.org/v1
+OPENAI_API_KEY=qf_a105992abe5eedee42c3a28f9fbf03c254b97c5e3132d980fc0146d90d4f37f5
+OPENAI_MODEL=officina-deepseek-v4-1-flash
 
